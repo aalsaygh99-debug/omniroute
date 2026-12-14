@@ -1,0 +1,43 @@
+{
+  "_note": "Candidates are matched at apply-time against the live GET /v1/models list of YOUR instance. A candidate matches a model id that contains both `provider` and `contains` (case-insensitive). Unmatched candidates are skipped, so nothing is created for a provider you have not connected. Only providers with an official free tier and no billing are listed. Adjust freely.",
+  "settings": {
+    "freeAccessPolicy": "strict",
+    "excludeTosAvoid": true
+  },
+  "combos": [
+    {
+      "name": "studio-ar",
+      "team": "Arabic team",
+      "strategy": "priority",
+      "candidates": [
+        { "provider": "gemini", "contains": "flash" },
+        { "provider": "qwen", "contains": "max" },
+        { "provider": "cloudflare", "contains": "llama" },
+        { "provider": "groq", "contains": "llama" },
+        { "provider": "openrouter", "contains": ":free" }
+      ]
+    },
+    {
+      "name": "studio-de",
+      "team": "German team",
+      "strategy": "priority",
+      "candidates": [
+        { "provider": "gemini", "contains": "flash" },
+        { "provider": "groq", "contains": "llama" },
+        { "provider": "cloudflare", "contains": "llama" },
+        { "provider": "openrouter", "contains": ":free" }
+      ]
+    },
+    {
+      "name": "studio-en",
+      "team": "English team",
+      "strategy": "priority",
+      "candidates": [
+        { "provider": "groq", "contains": "llama" },
+        { "provider": "gemini", "contains": "flash" },
+        { "provider": "cloudflare", "contains": "llama" },
+        { "provider": "openrouter", "contains": ":free" }
+      ]
+    }
+  ]
+}
